@@ -4,10 +4,10 @@ import { MetaPixel } from "@/components/MetaPixel";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://steelmind.store"),
-  title: "SteelMind — 1,000+ Frontend & Full-Stack Interview Q&A Vault",
+  title: "SteelMind — 1,000+ Frontend & Full-Stack Interview Questions & Answers",
   description: "SteelMind: 500 real production scenarios, debugging challenges and architecture deep dives for Indian tech interviews.",
   openGraph: {
-    title: "SteelMind — 1,000+ Frontend & Full-Stack Interview Q&A Vault",
+    title: "SteelMind — 1,000+ Frontend & Full-Stack Interview Questions & Answers",
     description: "500 real production scenarios, debugging challenges and architecture deep dives for Indian tech interviews.",
     url: "https://steelmind.store",
     siteName: "SteelMind",

@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import { ThankYouGate } from "@/components/ThankYouGate";
 
 export const metadata: Metadata = {
-  title: "Your Frontend & Full-Stack Vault Is Ready",
+  title: "Your Frontend & Full-Stack Ebook Is Ready",
   robots: { index: false, follow: false },
 };
 
