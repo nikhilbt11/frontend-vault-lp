@@ -4,7 +4,7 @@ import Script from "next/script";
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 
-const PIXEL_ID = "1730386855111293";
+const PIXEL_ID = "1550276210152252";
 
 declare global {
   interface Window {
