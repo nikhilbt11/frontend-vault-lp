@@ -3,7 +3,7 @@
 import { useSearchParams } from "next/navigation";
 import { PurchasePixel } from "@/components/PurchasePixel";
 
-const downloadUrl = "https://pub-716244d1cc0e4b2997b970c60a8010df.r2.dev/Frontend-FullStack-Interview-Vault-1000.zip";
+const downloadUrl = "https://pub-6645036a30d348768d4ed2b08b60ee75.r2.dev/Frontend-FullStack-Interview-Vault-1000%20.zip";
 
 export function ThankYouGate() {
   const params = useSearchParams();
