@@ -7,7 +7,7 @@ const downloadUrl = "https://pub-6645036a30d348768d4ed2b08b60ee75.r2.dev/Fronten
 
 export function ThankYouGate() {
   const params = useSearchParams();
-  const authorized = params.get("access") === "vault349" || Boolean(params.get("razorpay_payment_id"));
+  const authorized = params.get("access") === "vault349" || Boolean(params.get("razorpay_payment_id")) || Boolean(params.get("payment_id")) || params.get("razorpay_payment_link_status") === "paid";
 
   if (!authorized) {
     return <main className="min-h-screen bg-[#FBF8F2] text-[#0A1628] flex flex-col items-center justify-center px-4 py-12"><section className="w-full max-w-xl rounded-2xl border border-[#E6DDC8] bg-white p-6 text-center shadow-xl sm:p-10"><span className="mb-5 inline-flex items-center gap-2 rounded-full bg-[#E7F1EB] px-3.5 py-1.5 font-mono text-xs font-bold uppercase tracking-wider text-[#2D6A4F]">Access Control</span><h1 className="mb-3 font-serif text-3xl font-bold text-[#0A1628] sm:text-4xl">Access Restricted</h1><p className="text-sm leading-6 text-[#6B6660] sm:text-base">This delivery link is available after a successful payment. If you have already paid, use the payment link or contact support.</p><a className="mt-6 inline-flex w-full items-center justify-center rounded-xl bg-[#0A1628] px-6 py-4 font-semibold text-white transition hover:bg-[#142b47]" href="/">Back to the eBook &rarr;</a><p className="mt-5 text-xs text-[#6B6660]">Paid already? Contact support at support@steelmind.store</p></section></main>;

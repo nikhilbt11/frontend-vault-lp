@@ -14,7 +14,7 @@ declare global {
 
 export function trackInitiateCheckout() {
   window.fbq?.("track", "InitiateCheckout", {
-    content_name: "1000+ Frontend & Full-Stack Interview Questions & Answers",
+    content_name: "1000+ Full-Stack Interview eBook + 505 DSA Handbook",
     currency: "INR",
     value: 199,
   });
@@ -27,16 +27,6 @@ export function MetaPixel() {
     window.fbq?.("track", "PageView");
   }, [pathname]);
 
-  useEffect(() => {
-    const handleCheckoutClick = (event: MouseEvent) => {
-      const target = event.target as HTMLElement;
-      const checkoutLink = target.closest<HTMLAnchorElement>('a[href="https://rzp.io/rzp/bFbXw2Yp"]');
-      if (checkoutLink) trackInitiateCheckout();
-    };
-    document.addEventListener("click", handleCheckoutClick);
-    return () => document.removeEventListener("click", handleCheckoutClick);
-  }, []);
-
   return <Script id="meta-pixel" strategy="afterInteractive" dangerouslySetInnerHTML={{ __html: `
     !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
     n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
@@ -44,6 +34,5 @@ export function MetaPixel() {
     t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window, document,'script',
     'https://connect.facebook.net/en_US/fbevents.js');
     fbq('init', '${PIXEL_ID}');
-    fbq('track', 'PageView');
   ` }} />;
 }
