@@ -16,7 +16,7 @@ export function trackInitiateCheckout() {
   window.fbq?.("track", "InitiateCheckout", {
     content_name: "1000+ Frontend & Full-Stack Interview Questions & Answers",
     currency: "INR",
-    value: 349,
+    value: 199,
   });
 }
 
